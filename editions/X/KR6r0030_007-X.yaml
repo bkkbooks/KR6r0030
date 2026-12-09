@@ -8,34 +8,34 @@ body:
   hash: sha256:f9f6652f0a7d9dc57b98064b104330701f9ccd2ff802f3765f3c1afda8e64f0f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 釋迦如來應化錄下三, id: KR6r0030_X_2c-juan-start, juan_n: 2c, jhead: 釋迦如來應化錄下三}
-  - {type: 其他, offset: 9, content: 金剛哀戀, id: KR6r0030_X_2c-mulu-1, level: '1'}
-  - {type: 其他, offset: 301, content: 佛母得夢, id: KR6r0030_X_2c-mulu-2, level: '1'}
-  - {type: 其他, offset: 589, content: 昇天報母, id: KR6r0030_X_2c-mulu-3, level: '1'}
-  - {type: 其他, offset: 880, content: 佛母散華, id: KR6r0030_X_2c-mulu-4, level: '1'}
-  - {type: 其他, offset: 1170, content: 佛從棺起, id: KR6r0030_X_2c-mulu-5, level: '1'}
-  - {type: 其他, offset: 1462, content: 金棺不動, id: KR6r0030_X_2c-mulu-6, level: '1'}
-  - {type: 其他, offset: 1751, content: 金棺自舉, id: KR6r0030_X_2c-mulu-7, level: '1'}
-  - {type: 其他, offset: 2043, content: 佛現雙足, id: KR6r0030_X_2c-mulu-8, level: '1'}
-  - {type: 其他, offset: 2334, content: 凡火不然, id: KR6r0030_X_2c-mulu-9, level: '1'}
-  - {type: 其他, offset: 2625, content: 聖火自焚, id: KR6r0030_X_2c-mulu-10, level: '1'}
-  - {type: 其他, offset: 2916, content: 均分舍利, id: KR6r0030_X_2c-mulu-11, level: '1'}
-  - {type: 其他, offset: 3208, content: 結集法藏, id: KR6r0030_X_2c-mulu-12, level: '1'}
-  - {type: 其他, offset: 3498, content: 育王起塔, id: KR6r0030_X_2c-mulu-13, level: '1'}
-  - {type: 其他, offset: 3790, content: 育王得珠, id: KR6r0030_X_2c-mulu-14, level: '1'}
-  - {type: 其他, offset: 4081, content: 迦葉付法, id: KR6r0030_X_2c-mulu-15, level: '1'}
-  - {type: 其他, offset: 4371, content: 迦葉入定, id: KR6r0030_X_2c-mulu-16, level: '1'}
-  - {type: 其他, offset: 4663, content: 商那受法, id: KR6r0030_X_2c-mulu-17, level: '1'}
-  - {type: 其他, offset: 4954, content: 毱多籌筭, id: KR6r0030_X_2c-mulu-18, level: '1'}
-  - {type: 其他, offset: 5241, content: 蜜多持幡, id: KR6r0030_X_2c-mulu-19, level: '1'}
-  - {type: 其他, offset: 5529, content: 馬鳴辭屈, id: KR6r0030_X_2c-mulu-20, level: '1'}
-  - {type: 其他, offset: 5821, content: 龍樹造論, id: KR6r0030_X_2c-mulu-21, level: '1'}
-  - {type: 其他, offset: 6112, content: 提婆鑿眸, id: KR6r0030_X_2c-mulu-22, level: '1'}
-  - {type: 其他, offset: 6404, content: 天親造論, id: KR6r0030_X_2c-mulu-23, level: '1'}
-  - {type: 其他, offset: 6695, content: 神僧應供, id: KR6r0030_X_2c-mulu-24, level: '1'}
-  - {type: 其他, offset: 6987, content: 十大明王, id: KR6r0030_X_2c-mulu-25, level: '1'}
-  - {type: 其他, offset: 7279, content: 護法諸天, id: KR6r0030_X_2c-mulu-26, level: '1'}
-  - {type: 其他, offset: 7572, content: 師子傳法, id: KR6r0030_X_2c-mulu-27, level: '1'}
-  - {type: 其他, offset: 7861, content: 達磨西來, id: KR6r0030_X_2c-mulu-28, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 金剛哀戀, id: KR6r0030_X_2c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 301, content: 佛母得夢, id: KR6r0030_X_2c-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 589, content: 昇天報母, id: KR6r0030_X_2c-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 880, content: 佛母散華, id: KR6r0030_X_2c-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1170, content: 佛從棺起, id: KR6r0030_X_2c-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1462, content: 金棺不動, id: KR6r0030_X_2c-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1751, content: 金棺自舉, id: KR6r0030_X_2c-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2043, content: 佛現雙足, id: KR6r0030_X_2c-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2334, content: 凡火不然, id: KR6r0030_X_2c-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2625, content: 聖火自焚, id: KR6r0030_X_2c-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2916, content: 均分舍利, id: KR6r0030_X_2c-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3208, content: 結集法藏, id: KR6r0030_X_2c-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3498, content: 育王起塔, id: KR6r0030_X_2c-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3790, content: 育王得珠, id: KR6r0030_X_2c-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4081, content: 迦葉付法, id: KR6r0030_X_2c-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4371, content: 迦葉入定, id: KR6r0030_X_2c-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4663, content: 商那受法, id: KR6r0030_X_2c-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4954, content: 毱多籌筭, id: KR6r0030_X_2c-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5241, content: 蜜多持幡, id: KR6r0030_X_2c-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5529, content: 馬鳴辭屈, id: KR6r0030_X_2c-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5821, content: 龍樹造論, id: KR6r0030_X_2c-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6112, content: 提婆鑿眸, id: KR6r0030_X_2c-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6404, content: 天親造論, id: KR6r0030_X_2c-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6695, content: 神僧應供, id: KR6r0030_X_2c-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6987, content: 十大明王, id: KR6r0030_X_2c-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7279, content: 護法諸天, id: KR6r0030_X_2c-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7572, content: 師子傳法, id: KR6r0030_X_2c-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7861, content: 達磨西來, id: KR6r0030_X_2c-mulu-28, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8153, content: 釋迦如來應化錄下三終, id: KR6r0030_X_2c-juan-end, juan_n: 2c, jhead: 釋迦如來應化錄下三終}
 metadata:
   title: 釋迦如來應化錄
@@ -45,4 +45,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
     old_id: X75n1511
-hash: sha256:ea2deb2a4de431254259cb9f4217175564ece55fafa1b327ae8d68041efe4122
+hash: sha256:2c3a5204dd07e98ff242a80ccf1391d90cd5f70816f4dca60df4f70fb7a5ab34

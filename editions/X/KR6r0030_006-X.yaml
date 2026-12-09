@@ -8,32 +8,32 @@ body:
   hash: sha256:b9f789b8ced8ff0ff2bd565ac97107b96d52c03b515c6f3cfa67f6a9329e06b6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 釋迦如來應化錄下二, id: KR6r0030_X_2b-juan-start, juan_n: 2b, jhead: 釋迦如來應化錄下二}
-  - {type: 其他, offset: 9, content: 佛還覲父, id: KR6r0030_X_2b-mulu-1, level: '1'}
-  - {type: 其他, offset: 301, content: 殯送父王, id: KR6r0030_X_2b-mulu-2, level: '1'}
-  - {type: 其他, offset: 591, content: 佛救釋種, id: KR6r0030_X_2b-mulu-3, level: '1'}
-  - {type: 其他, offset: 882, content: 為母說法, id: KR6r0030_X_2b-mulu-4, level: '1'}
-  - {type: 其他, offset: 1174, content: 最初造像, id: KR6r0030_X_2b-mulu-5, level: '1'}
-  - {type: 其他, offset: 1465, content: 浴佛形像, id: KR6r0030_X_2b-mulu-6, level: '1'}
-  - {type: 其他, offset: 1752, content: 姨母涅槃, id: KR6r0030_X_2b-mulu-7, level: '1'}
-  - {type: 其他, offset: 2044, content: 請佛入滅, id: KR6r0030_X_2b-mulu-8, level: '1'}
-  - {type: 其他, offset: 2336, content: 佛指移石, id: KR6r0030_X_2b-mulu-9, level: '1'}
-  - {type: 其他, offset: 2626, content: 囑分舍利, id: KR6r0030_X_2b-mulu-10, level: '1'}
-  - {type: 其他, offset: 2916, content: 付囑諸天, id: KR6r0030_X_2b-mulu-11, level: '1'}
-  - {type: 其他, offset: 3206, content: 付囑龍王, id: KR6r0030_X_2b-mulu-12, level: '1'}
-  - {type: 其他, offset: 3498, content: 請佛住世, id: KR6r0030_X_2b-mulu-13, level: '1'}
-  - {type: 其他, offset: 3787, content: 天龍悲泣, id: KR6r0030_X_2b-mulu-14, level: '1'}
-  - {type: 其他, offset: 4078, content: 魔王說呪, id: KR6r0030_X_2b-mulu-15, level: '1'}
-  - {type: 其他, offset: 4368, content: 純陀後供, id: KR6r0030_X_2b-mulu-16, level: '1'}
-  - {type: 其他, offset: 4659, content: 度須䟦陀, id: KR6r0030_X_2b-mulu-17, level: '1'}
-  - {type: 其他, offset: 4951, content: 佛現金剛, id: KR6r0030_X_2b-mulu-18, level: '1'}
-  - {type: 其他, offset: 5242, content: 如來懸記, id: KR6r0030_X_2b-mulu-19, level: '1'}
-  - {type: 其他, offset: 5532, content: 最後垂訓, id: KR6r0030_X_2b-mulu-20, level: '1'}
-  - {type: 其他, offset: 5821, content: 臨終遺教, id: KR6r0030_X_2b-mulu-21, level: '1'}
-  - {type: 其他, offset: 6113, content: 茶毗法則, id: KR6r0030_X_2b-mulu-22, level: '1'}
-  - {type: 其他, offset: 6404, content: 造塔法式, id: KR6r0030_X_2b-mulu-23, level: '1'}
-  - {type: 其他, offset: 6695, content: 應盡還源, id: KR6r0030_X_2b-mulu-24, level: '1'}
-  - {type: 其他, offset: 6984, content: 雙林入滅, id: KR6r0030_X_2b-mulu-25, level: '1'}
-  - {type: 'cbeta:juan-end', offset: 7276, content: 釋迦如來應化錄下二, id: KR6r0030_X_2b-juan-end, juan_n: 2b, jhead: 釋迦如來應化錄下二}
+  - {type: 'cbeta:mulu', offset: 9, content: 佛還覲父, id: KR6r0030_X_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 301, content: 殯送父王, id: KR6r0030_X_2b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 591, content: 佛救釋種, id: KR6r0030_X_2b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 882, content: 為母說法, id: KR6r0030_X_2b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1174, content: 最初造像, id: KR6r0030_X_2b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1465, content: 浴佛形像, id: KR6r0030_X_2b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1752, content: 姨母涅槃, id: KR6r0030_X_2b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2044, content: 請佛入滅, id: KR6r0030_X_2b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2336, content: 佛指移石, id: KR6r0030_X_2b-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2626, content: 囑分舍利, id: KR6r0030_X_2b-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2916, content: 付囑諸天, id: KR6r0030_X_2b-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3206, content: 付囑龍王, id: KR6r0030_X_2b-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3498, content: 請佛住世, id: KR6r0030_X_2b-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3787, content: 天龍悲泣, id: KR6r0030_X_2b-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4078, content: 魔王說呪, id: KR6r0030_X_2b-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4368, content: 純陀後供, id: KR6r0030_X_2b-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4659, content: 度須䟦陀, id: KR6r0030_X_2b-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4951, content: 佛現金剛, id: KR6r0030_X_2b-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5242, content: 如來懸記, id: KR6r0030_X_2b-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5532, content: 最後垂訓, id: KR6r0030_X_2b-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5821, content: 臨終遺教, id: KR6r0030_X_2b-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6113, content: 茶毗法則, id: KR6r0030_X_2b-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6404, content: 造塔法式, id: KR6r0030_X_2b-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6695, content: 應盡還源, id: KR6r0030_X_2b-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6984, content: 雙林入滅, id: KR6r0030_X_2b-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:juan-end', offset: 7276, content: 釋迦如來應化錄下二。, id: KR6r0030_X_2b-juan-end, juan_n: 2b, jhead: 釋迦如來應化錄下二。}
 metadata:
   title: 釋迦如來應化錄
   edition:
@@ -42,4 +42,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
     old_id: X75n1511
-hash: sha256:3ca010bd75d128d8605dd396ff35261f1a270a4d5581f595747b80b371ea6bd0
+hash: sha256:51ae6192b0aa33650e3e648a7155b55a31a206884485c3bff91c2d970aeb8e89

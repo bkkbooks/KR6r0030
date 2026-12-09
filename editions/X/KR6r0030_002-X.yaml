@@ -8,60 +8,60 @@ body:
   hash: sha256:e73bcffad836cfeed3f5e1b9c85bd89d42dded3fcea74bc86f8ec8c26870c0cd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 釋迦如來應化錄上一, id: KR6r0030_X_1a-juan-start, juan_n: 1a, jhead: 釋迦如來應化錄上一}
-  - {type: 其他, offset: 9, content: 釋迦垂迹, id: KR6r0030_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 268, content: 最初因地, id: KR6r0030_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 559, content: 買華供佛, id: KR6r0030_X_1a-mulu-3, level: '1'}
-  - {type: 其他, offset: 849, content: 上託兜率, id: KR6r0030_X_1a-mulu-4, level: '1'}
-  - {type: 其他, offset: 1137, content: 瞿曇貴姓, id: KR6r0030_X_1a-mulu-5, level: '1'}
-  - {type: 其他, offset: 1428, content: 淨飯聖王, id: KR6r0030_X_1a-mulu-6, level: '1'}
-  - {type: 其他, offset: 1719, content: 摩耶託夢, id: KR6r0030_X_1a-mulu-7, level: '1'}
-  - {type: 其他, offset: 2008, content: 樹下誕生, id: KR6r0030_X_1a-mulu-8, level: '1'}
-  - {type: 其他, offset: 2298, content: 從園還城, id: KR6r0030_X_1a-mulu-9, level: '1'}
-  - {type: 其他, offset: 2587, content: 仙人占相, id: KR6r0030_X_1a-mulu-10, level: '1'}
-  - {type: 其他, offset: 2877, content: 大赦修福, id: KR6r0030_X_1a-mulu-11, level: '1'}
-  - {type: 其他, offset: 3165, content: 姨母養育, id: KR6r0030_X_1a-mulu-12, level: '1'}
-  - {type: 其他, offset: 3453, content: 往謁天祠, id: KR6r0030_X_1a-mulu-13, level: '1'}
-  - {type: 其他, offset: 3744, content: 園林嬉戲, id: KR6r0030_X_1a-mulu-14, level: '1'}
-  - {type: 其他, offset: 4035, content: 習學書數, id: KR6r0030_X_1a-mulu-15, level: '1'}
-  - {type: 其他, offset: 4323, content: 講演武藝, id: KR6r0030_X_1a-mulu-16, level: '1'}
-  - {type: 其他, offset: 4615, content: 太子灌頂, id: KR6r0030_X_1a-mulu-17, level: '1'}
-  - {type: 其他, offset: 4906, content: 遊觀農務, id: KR6r0030_X_1a-mulu-18, level: '1'}
-  - {type: 其他, offset: 5197, content: 諸王捔力, id: KR6r0030_X_1a-mulu-19, level: '1'}
-  - {type: 其他, offset: 5488, content: 悉達納妃, id: KR6r0030_X_1a-mulu-20, level: '1'}
-  - {type: 其他, offset: 5778, content: 五欲娛樂, id: KR6r0030_X_1a-mulu-21, level: '1'}
-  - {type: 其他, offset: 6067, content: 空聲警策, id: KR6r0030_X_1a-mulu-22, level: '1'}
-  - {type: 其他, offset: 6357, content: 飯王應夢, id: KR6r0030_X_1a-mulu-23, level: '1'}
-  - {type: 其他, offset: 6649, content: 路逢老人, id: KR6r0030_X_1a-mulu-24, level: '1'}
-  - {type: 其他, offset: 6941, content: 道見病臥, id: KR6r0030_X_1a-mulu-25, level: '1'}
-  - {type: 其他, offset: 7232, content: 路覩死屍, id: KR6r0030_X_1a-mulu-26, level: '1'}
-  - {type: 其他, offset: 7522, content: 得遇沙門, id: KR6r0030_X_1a-mulu-27, level: '1'}
-  - {type: 其他, offset: 7813, content: 耶輸應夢, id: KR6r0030_X_1a-mulu-28, level: '1'}
-  - {type: 其他, offset: 8103, content: 初啟出家, id: KR6r0030_X_1a-mulu-29, level: '1'}
-  - {type: 其他, offset: 8393, content: 夜半踰城, id: KR6r0030_X_1a-mulu-30, level: '1'}
-  - {type: 其他, offset: 8682, content: 金刀落髮, id: KR6r0030_X_1a-mulu-31, level: '1'}
-  - {type: 其他, offset: 8973, content: 車匿辭還, id: KR6r0030_X_1a-mulu-32, level: '1'}
-  - {type: 其他, offset: 9263, content: 車匿還宮, id: KR6r0030_X_1a-mulu-33, level: '1'}
-  - {type: 其他, offset: 9551, content: 詰問林僊, id: KR6r0030_X_1a-mulu-34, level: '1'}
-  - {type: 其他, offset: 9841, content: 勸請迴宮, id: KR6r0030_X_1a-mulu-35, level: '1'}
-  - {type: 其他, offset: 10125, content: 調伏二僊, id: KR6r0030_X_1a-mulu-36, level: '1'}
-  - {type: 其他, offset: 10414, content: 六年苦行, id: KR6r0030_X_1a-mulu-37, level: '1'}
-  - {type: 其他, offset: 10702, content: 遠餉資粮, id: KR6r0030_X_1a-mulu-38, level: '1'}
-  - {type: 其他, offset: 10990, content: 牧女乳糜, id: KR6r0030_X_1a-mulu-39, level: '1'}
-  - {type: 其他, offset: 11275, content: 禪河澡浴, id: KR6r0030_X_1a-mulu-40, level: '1'}
-  - {type: 其他, offset: 11564, content: 帝釋獻衣, id: KR6r0030_X_1a-mulu-41, level: '1'}
-  - {type: 其他, offset: 11851, content: 詣菩提場, id: KR6r0030_X_1a-mulu-42, level: '1'}
-  - {type: 其他, offset: 12141, content: 天人獻草, id: KR6r0030_X_1a-mulu-43, level: '1'}
-  - {type: 其他, offset: 12431, content: 龍王讚歎, id: KR6r0030_X_1a-mulu-44, level: '1'}
-  - {type: 其他, offset: 12718, content: 坐菩提座, id: KR6r0030_X_1a-mulu-45, level: '1'}
-  - {type: 其他, offset: 13008, content: 魔王得夢, id: KR6r0030_X_1a-mulu-46, level: '1'}
-  - {type: 其他, offset: 13298, content: 魔子諫父, id: KR6r0030_X_1a-mulu-47, level: '1'}
-  - {type: 其他, offset: 13585, content: 魔女妶媚, id: KR6r0030_X_1a-mulu-48, level: '1'}
-  - {type: 其他, offset: 13875, content: 魔軍拒戰, id: KR6r0030_X_1a-mulu-49, level: '1'}
-  - {type: 其他, offset: 14165, content: 魔眾拽缾, id: KR6r0030_X_1a-mulu-50, level: '1'}
-  - {type: 其他, offset: 14455, content: 地神作證, id: KR6r0030_X_1a-mulu-51, level: '1'}
-  - {type: 其他, offset: 14745, content: 魔子懺悔, id: KR6r0030_X_1a-mulu-52, level: '1'}
-  - {type: 其他, offset: 15035, content: 菩薩降魔, id: KR6r0030_X_1a-mulu-53, level: '1'}
-  - {type: 其他, offset: 15322, content: 成等正覺, id: KR6r0030_X_1a-mulu-54, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 釋迦垂迹, id: KR6r0030_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 268, content: 最初因地, id: KR6r0030_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 559, content: 買華供佛, id: KR6r0030_X_1a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 849, content: 上託兜率, id: KR6r0030_X_1a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1137, content: 瞿曇貴姓, id: KR6r0030_X_1a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1428, content: 淨飯聖王, id: KR6r0030_X_1a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1719, content: 摩耶託夢, id: KR6r0030_X_1a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2008, content: 樹下誕生, id: KR6r0030_X_1a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2298, content: 從園還城, id: KR6r0030_X_1a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2587, content: 仙人占相, id: KR6r0030_X_1a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2877, content: 大赦修福, id: KR6r0030_X_1a-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3165, content: 姨母養育, id: KR6r0030_X_1a-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3453, content: 往謁天祠, id: KR6r0030_X_1a-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3744, content: 園林嬉戲, id: KR6r0030_X_1a-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4035, content: 習學書數, id: KR6r0030_X_1a-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4323, content: 講演武藝, id: KR6r0030_X_1a-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4615, content: 太子灌頂, id: KR6r0030_X_1a-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4906, content: 遊觀農務, id: KR6r0030_X_1a-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5197, content: 諸王捔力, id: KR6r0030_X_1a-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5488, content: 悉達納妃, id: KR6r0030_X_1a-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5778, content: 五欲娛樂, id: KR6r0030_X_1a-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6067, content: 空聲警策, id: KR6r0030_X_1a-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6357, content: 飯王應夢, id: KR6r0030_X_1a-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6649, content: 路逢老人, id: KR6r0030_X_1a-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6941, content: 道見病臥, id: KR6r0030_X_1a-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7232, content: 路覩死屍, id: KR6r0030_X_1a-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7522, content: 得遇沙門, id: KR6r0030_X_1a-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7813, content: 耶輸應夢, id: KR6r0030_X_1a-mulu-28, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8103, content: 初啟出家, id: KR6r0030_X_1a-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8393, content: 夜半踰城, id: KR6r0030_X_1a-mulu-30, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8682, content: 金刀落髮, id: KR6r0030_X_1a-mulu-31, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8973, content: 車匿辭還, id: KR6r0030_X_1a-mulu-32, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9263, content: 車匿還宮, id: KR6r0030_X_1a-mulu-33, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9551, content: 詰問林僊, id: KR6r0030_X_1a-mulu-34, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9841, content: 勸請迴宮, id: KR6r0030_X_1a-mulu-35, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10125, content: 調伏二僊, id: KR6r0030_X_1a-mulu-36, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10414, content: 六年苦行, id: KR6r0030_X_1a-mulu-37, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10702, content: 遠餉資粮, id: KR6r0030_X_1a-mulu-38, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10990, content: 牧女乳糜, id: KR6r0030_X_1a-mulu-39, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11275, content: 禪河澡浴, id: KR6r0030_X_1a-mulu-40, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11564, content: 帝釋獻衣, id: KR6r0030_X_1a-mulu-41, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11851, content: 詣菩提場, id: KR6r0030_X_1a-mulu-42, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12141, content: 天人獻草, id: KR6r0030_X_1a-mulu-43, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12431, content: 龍王讚歎, id: KR6r0030_X_1a-mulu-44, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12718, content: 坐菩提座, id: KR6r0030_X_1a-mulu-45, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13008, content: 魔王得夢, id: KR6r0030_X_1a-mulu-46, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13298, content: 魔子諫父, id: KR6r0030_X_1a-mulu-47, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13585, content: 魔女妶媚, id: KR6r0030_X_1a-mulu-48, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13875, content: 魔軍拒戰, id: KR6r0030_X_1a-mulu-49, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14165, content: 魔眾拽缾, id: KR6r0030_X_1a-mulu-50, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14455, content: 地神作證, id: KR6r0030_X_1a-mulu-51, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14745, content: 魔子懺悔, id: KR6r0030_X_1a-mulu-52, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15035, content: 菩薩降魔, id: KR6r0030_X_1a-mulu-53, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15322, content: 成等正覺, id: KR6r0030_X_1a-mulu-54, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15614, content: 釋迦如來應化錄上一, id: KR6r0030_X_1a-juan-end, juan_n: 1a, jhead: 釋迦如來應化錄上一}
 metadata:
   title: 釋迦如來應化錄
@@ -71,4 +71,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
     old_id: X75n1511
-hash: sha256:79cbaf6f303386e43205ab649c32d153afe6a03b4e2cb296af325c4439089d66
+hash: sha256:fadc575c46ae7adfbcda4d0c4d61c2447ed3c4699687fb0b55170e20153cf059

@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6r0030/v1
 canonical_location: https://kanripo.org/bkk/KR6r0030/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 釋迦如來應化錄
   identifiers:
-    alt_id:
-    - X75n1511
+    krp: KR6r0030
+    cbeta: X75n1511
+    cbeta_old_id: X75n1511
+    authorityid: CA0003125
+    json_key: X1511
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
@@ -15,2179 +18,883 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6r0030_000.yaml, hash: 'sha256:0ae5415ea3ba2124b57a451156fc7131f1f2624bc68a6a2a24779f1b213c9e40'}
-  - {seq: 2, filename: KR6r0030_002.yaml, hash: 'sha256:7738959b76e9644e5351dc8e90935bc91d2c25bc5db1eebdedaa818750773632'}
-  - {seq: 3, filename: KR6r0030_003.yaml, hash: 'sha256:7d7159cc9fa983451e970e662a111d883199e39979702fd9dd89059c05990ad5'}
-  - {seq: 4, filename: KR6r0030_004.yaml, hash: 'sha256:d8564552e541f6f6dcfd7cd57db1f08678b4b82a106ac1fb9e473cfd85caef3b'}
-  - {seq: 5, filename: KR6r0030_005.yaml, hash: 'sha256:8f56469d9cefd8072fd0a10d85d71cf2f1ec81951bd4a611927debb60d9ad805'}
-  - {seq: 6, filename: KR6r0030_006.yaml, hash: 'sha256:aedc2980392af45ee563fad0a705c7bb131f5dfce0d49ffac68204ce4eed4863'}
-  - {seq: 7, filename: KR6r0030_007.yaml, hash: 'sha256:9041a86b3bbc6a25b0bdf838f169cfcdd793b684b7175ed79ad8e571a9c8b185'}
+  - {seq: 0, filename: KR6r0030_000.yaml, hash: 'sha256:d1890abd2113b94fd82b1570d2ad8c57c09ba47d71d39324fa9e8627f43aea8d'}
+  - {seq: 2, filename: KR6r0030_002.yaml, hash: 'sha256:fadc575c46ae7adfbcda4d0c4d61c2447ed3c4699687fb0b55170e20153cf059'}
+  - {seq: 3, filename: KR6r0030_003.yaml, hash: 'sha256:203076403a9747063c01ae190b909eb846ed6ceef27c5db99011e18dc2de971f'}
+  - {seq: 4, filename: KR6r0030_004.yaml, hash: 'sha256:f0c80d31e4f50815a509c68a1a06997da0c1d2c6e9f6e9a5f7b9368e0e8b9d14'}
+  - {seq: 5, filename: KR6r0030_005.yaml, hash: 'sha256:afdade3e58c9506ade588d5967bc5a14a6e74956ea7f4f8942066f0202ae692b'}
+  - {seq: 6, filename: KR6r0030_006.yaml, hash: 'sha256:51ae6192b0aa33650e3e648a7155b55a31a206884485c3bff91c2d970aeb8e89'}
+  - {seq: 7, filename: KR6r0030_007.yaml, hash: 'sha256:2c3a5204dd07e98ff242a80ccf1391d90cd5f70816f4dca60df4f70fb7a5ab34'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0030_000.markers.yaml, hash: 'sha256:d30d1f3ae6fa65c84453d77c6368e94d1aa2c4fb5f70fe38c41808a6cb344fd8'}
-  - {seq: 2, role: markers, filename: assets/KR6r0030_002.markers.yaml, hash: 'sha256:b4555de952f4ab4a38de0685b1828184665537fba39104cd3357f6b58576d268'}
-  - {seq: 3, role: markers, filename: assets/KR6r0030_003.markers.yaml, hash: 'sha256:819afba2ecdd8a1750d8a3f45f0a282700354f086cec73b40431626baa8ace39'}
-  - {seq: 4, role: markers, filename: assets/KR6r0030_004.markers.yaml, hash: 'sha256:c019497613d259aaf0d6c6c6d9fba68ebe8ac10f480652352c34d58a64d5ee34'}
-  - {seq: 5, role: markers, filename: assets/KR6r0030_005.markers.yaml, hash: 'sha256:386688c9f29c827965403c1fcf631c05953033f144f2fb17aa4db9c59fc3498a'}
-  - {seq: 6, role: markers, filename: assets/KR6r0030_006.markers.yaml, hash: 'sha256:8530423cc1a7e53c3ff07e0c65f1bdfcb8e87bf1ad4a56cc07dc73c7bea86c98'}
-  - {seq: 7, role: markers, filename: assets/KR6r0030_007.markers.yaml, hash: 'sha256:5255336cdc347ae2cf9b3033dc6a40d65ce6eb65d15f42744bd202dec9c8d4c1'}
+  - {seq: 0, role: markers, filename: assets/KR6r0030_000.markers.yaml, hash: 'sha256:5b392c859fdab34a0adb6e2495231612b211fda87726b0e92136865132e07617'}
+  - {seq: 2, role: markers, filename: assets/KR6r0030_002.markers.yaml, hash: 'sha256:a6e231efbf2b0338aab8bcff9b859f852f213cea4c2af766bb33fa11809a7859'}
+  - {seq: 3, role: markers, filename: assets/KR6r0030_003.markers.yaml, hash: 'sha256:5703da8b4cb69823eeeefad33746434f2f2ddfcc0a3ed94490a7f6da6b2c8c99'}
+  - {seq: 4, role: markers, filename: assets/KR6r0030_004.markers.yaml, hash: 'sha256:9d2371096ba8c6ea669ba38d29a9085b014785457ba9546e93b985c380c38a63'}
+  - {seq: 5, role: markers, filename: assets/KR6r0030_005.markers.yaml, hash: 'sha256:d4f10acd07133c485ec417d24884f662261a6c4a1758577fd35131042438040c'}
+  - {seq: 6, role: markers, filename: assets/KR6r0030_006.markers.yaml, hash: 'sha256:6f9e5b8ea461e696be28a5d9935ffc834506b7b2e3d6dd0d482fc0fadfb839bc'}
+  - {seq: 7, role: markers, filename: assets/KR6r0030_007.markers.yaml, hash: 'sha256:22881ffbad20718f0e3a726d91a7d3b35caa66ef4bafa10cdae7c687fb39566e'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6r0030_X_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6r0030_X_000-mulu-1, span: [front, 0, 0]}
   label: 釋迦如來應化錄目錄
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 15614
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-juan-start, span: [body, 0, 15614]}
   label: 釋迦如來應化錄上一
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-1, span: [body, 9, 9]}
   label: 釋迦垂迹
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-2
-    span:
-    - body
-    - 268
-    - 268
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-2, span: [body, 268, 268]}
   label: 最初因地
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-3
-    span:
-    - body
-    - 559
-    - 559
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-3, span: [body, 559, 559]}
   label: 買華供佛
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-4
-    span:
-    - body
-    - 849
-    - 849
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-4, span: [body, 849, 849]}
   label: 上託兜率
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-5
-    span:
-    - body
-    - 1137
-    - 1137
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-5, span: [body, 1137, 1137]}
   label: 瞿曇貴姓
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-6
-    span:
-    - body
-    - 1428
-    - 1428
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-6, span: [body, 1428, 1428]}
   label: 淨飯聖王
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-7
-    span:
-    - body
-    - 1719
-    - 1719
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-7, span: [body, 1719, 1719]}
   label: 摩耶託夢
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-8
-    span:
-    - body
-    - 2008
-    - 2008
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-8, span: [body, 2008, 2008]}
   label: 樹下誕生
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-9
-    span:
-    - body
-    - 2298
-    - 2298
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-9, span: [body, 2298, 2298]}
   label: 從園還城
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-10
-    span:
-    - body
-    - 2587
-    - 2587
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-10, span: [body, 2587, 2587]}
   label: 仙人占相
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-11
-    span:
-    - body
-    - 2877
-    - 2877
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-11, span: [body, 2877, 2877]}
   label: 大赦修福
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-12
-    span:
-    - body
-    - 3165
-    - 3165
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-12, span: [body, 3165, 3165]}
   label: 姨母養育
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-13
-    span:
-    - body
-    - 3453
-    - 3453
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-13, span: [body, 3453, 3453]}
   label: 往謁天祠
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-14
-    span:
-    - body
-    - 3744
-    - 3744
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-14, span: [body, 3744, 3744]}
   label: 園林嬉戲
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-15
-    span:
-    - body
-    - 4035
-    - 4035
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-15, span: [body, 4035, 4035]}
   label: 習學書數
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-16
-    span:
-    - body
-    - 4323
-    - 4323
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-16, span: [body, 4323, 4323]}
   label: 講演武藝
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-17
-    span:
-    - body
-    - 4615
-    - 4615
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-17, span: [body, 4615, 4615]}
   label: 太子灌頂
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-18
-    span:
-    - body
-    - 4906
-    - 4906
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-18, span: [body, 4906, 4906]}
   label: 遊觀農務
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-19
-    span:
-    - body
-    - 5197
-    - 5197
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-19, span: [body, 5197, 5197]}
   label: 諸王捔力
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-20
-    span:
-    - body
-    - 5488
-    - 5488
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-20, span: [body, 5488, 5488]}
   label: 悉達納妃
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-21
-    span:
-    - body
-    - 5778
-    - 5778
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-21, span: [body, 5778, 5778]}
   label: 五欲娛樂
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-22
-    span:
-    - body
-    - 6067
-    - 6067
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-22, span: [body, 6067, 6067]}
   label: 空聲警策
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-23
-    span:
-    - body
-    - 6357
-    - 6357
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-23, span: [body, 6357, 6357]}
   label: 飯王應夢
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-24
-    span:
-    - body
-    - 6649
-    - 6649
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-24, span: [body, 6649, 6649]}
   label: 路逢老人
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-25
-    span:
-    - body
-    - 6941
-    - 6941
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-25, span: [body, 6941, 6941]}
   label: 道見病臥
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-26
-    span:
-    - body
-    - 7232
-    - 7232
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-26, span: [body, 7232, 7232]}
   label: 路覩死屍
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-27
-    span:
-    - body
-    - 7522
-    - 7522
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-27, span: [body, 7522, 7522]}
   label: 得遇沙門
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-28
-    span:
-    - body
-    - 7813
-    - 7813
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-28, span: [body, 7813, 7813]}
   label: 耶輸應夢
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-29
-    span:
-    - body
-    - 8103
-    - 8103
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-29, span: [body, 8103, 8103]}
   label: 初啟出家
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-30
-    span:
-    - body
-    - 8393
-    - 8393
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-30, span: [body, 8393, 8393]}
   label: 夜半踰城
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-31
-    span:
-    - body
-    - 8682
-    - 8682
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-31, span: [body, 8682, 8682]}
   label: 金刀落髮
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-32
-    span:
-    - body
-    - 8973
-    - 8973
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-32, span: [body, 8973, 8973]}
   label: 車匿辭還
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-33
-    span:
-    - body
-    - 9263
-    - 9263
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-33, span: [body, 9263, 9263]}
   label: 車匿還宮
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-34
-    span:
-    - body
-    - 9551
-    - 9551
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-34, span: [body, 9551, 9551]}
   label: 詰問林僊
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-35
-    span:
-    - body
-    - 9841
-    - 9841
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-35, span: [body, 9841, 9841]}
   label: 勸請迴宮
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-36
-    span:
-    - body
-    - 10125
-    - 10125
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-36, span: [body, 10125, 10125]}
   label: 調伏二僊
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-37
-    span:
-    - body
-    - 10414
-    - 10414
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-37, span: [body, 10414, 10414]}
   label: 六年苦行
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-38
-    span:
-    - body
-    - 10702
-    - 10702
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-38, span: [body, 10702, 10702]}
   label: 遠餉資粮
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-39
-    span:
-    - body
-    - 10990
-    - 10990
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-39, span: [body, 10990, 10990]}
   label: 牧女乳糜
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-40
-    span:
-    - body
-    - 11275
-    - 11275
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-40, span: [body, 11275, 11275]}
   label: 禪河澡浴
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-41
-    span:
-    - body
-    - 11564
-    - 11564
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-41, span: [body, 11564, 11564]}
   label: 帝釋獻衣
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-42
-    span:
-    - body
-    - 11851
-    - 11851
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-42, span: [body, 11851, 11851]}
   label: 詣菩提場
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-43
-    span:
-    - body
-    - 12141
-    - 12141
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-43, span: [body, 12141, 12141]}
   label: 天人獻草
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-44
-    span:
-    - body
-    - 12431
-    - 12431
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-44, span: [body, 12431, 12431]}
   label: 龍王讚歎
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-45
-    span:
-    - body
-    - 12718
-    - 12718
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-45, span: [body, 12718, 12718]}
   label: 坐菩提座
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-46
-    span:
-    - body
-    - 13008
-    - 13008
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-46, span: [body, 13008, 13008]}
   label: 魔王得夢
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-47
-    span:
-    - body
-    - 13298
-    - 13298
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-47, span: [body, 13298, 13298]}
   label: 魔子諫父
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-48
-    span:
-    - body
-    - 13585
-    - 13585
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-48, span: [body, 13585, 13585]}
   label: 魔女妶媚
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-49
-    span:
-    - body
-    - 13875
-    - 13875
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-49, span: [body, 13875, 13875]}
   label: 魔軍拒戰
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-50
-    span:
-    - body
-    - 14165
-    - 14165
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-50, span: [body, 14165, 14165]}
   label: 魔眾拽缾
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-51
-    span:
-    - body
-    - 14455
-    - 14455
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-51, span: [body, 14455, 14455]}
   label: 地神作證
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-52
-    span:
-    - body
-    - 14745
-    - 14745
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-52, span: [body, 14745, 14745]}
   label: 魔子懺悔
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-53
-    span:
-    - body
-    - 15035
-    - 15035
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-53, span: [body, 15035, 15035]}
   label: 菩薩降魔
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6r0030_X_1a-mulu-54
-    span:
-    - body
-    - 15322
-    - 15322
+- ref: {seq: 2, marker_id: KR6r0030_X_1a-mulu-54, span: [body, 15322, 15322]}
   label: 成等正覺
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 7270
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-juan-start, span: [body, 0, 7270]}
   label: 釋迦如來應化錄上二
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-1, span: [body, 9, 9]}
   label: 諸天讚賀
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-2
-    span:
-    - body
-    - 301
-    - 301
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-2, span: [body, 301, 301]}
   label: 華嚴大法
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-3
-    span:
-    - body
-    - 591
-    - 591
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-3, span: [body, 591, 591]}
   label: 觀菩提樹
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-4
-    span:
-    - body
-    - 882
-    - 882
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-4, span: [body, 882, 882]}
   label: 龍宮入定
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-5
-    span:
-    - body
-    - 1172
-    - 1172
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-5, span: [body, 1172, 1172]}
   label: 林間宴坐
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-6
-    span:
-    - body
-    - 1463
-    - 1463
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-6, span: [body, 1463, 1463]}
   label: 四王獻鉢
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-7
-    span:
-    - body
-    - 1753
-    - 1753
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-7, span: [body, 1753, 1753]}
   label: 二商奉食
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-8
-    span:
-    - body
-    - 2037
-    - 2037
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-8, span: [body, 2037, 2037]}
   label: 梵天勸請
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-9
-    span:
-    - body
-    - 2329
-    - 2329
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-9, span: [body, 2329, 2329]}
   label: 轉妙法輪
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-10
-    span:
-    - body
-    - 2619
-    - 2619
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-10, span: [body, 2619, 2619]}
   label: 度富樓那
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-11
-    span:
-    - body
-    - 2910
-    - 2910
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-11, span: [body, 2910, 2910]}
   label: 仙人求度
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-12
-    span:
-    - body
-    - 3202
-    - 3202
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-12, span: [body, 3202, 3202]}
   label: 船師悔責
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-13
-    span:
-    - body
-    - 3492
-    - 3492
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-13, span: [body, 3492, 3492]}
   label: 耶舍得度
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-14
-    span:
-    - body
-    - 3783
-    - 3783
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-14, span: [body, 3783, 3783]}
   label: 降伏火龍
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-15
-    span:
-    - body
-    - 4073
-    - 4073
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-15, span: [body, 4073, 4073]}
   label: 急流分斷
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-16
-    span:
-    - body
-    - 4362
-    - 4362
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-16, span: [body, 4362, 4362]}
   label: 棄除祭器
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-17
-    span:
-    - body
-    - 4653
-    - 4653
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-17, span: [body, 4653, 4653]}
   label: 竹園精舍
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-18
-    span:
-    - body
-    - 4944
-    - 4944
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-18, span: [body, 4944, 4944]}
   label: 領徒投佛
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-19
-    span:
-    - body
-    - 5234
-    - 5234
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-19, span: [body, 5234, 5234]}
   label: 迦葉求度
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-20
-    span:
-    - body
-    - 5525
-    - 5525
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-20, span: [body, 5525, 5525]}
   label: 假孕謗佛
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-21
-    span:
-    - body
-    - 5814
-    - 5814
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-21, span: [body, 5814, 5814]}
   label: 請佛還國
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-22
-    span:
-    - body
-    - 6106
-    - 6106
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-22, span: [body, 6106, 6106]}
   label: 認子釋疑
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-23
-    span:
-    - body
-    - 6395
-    - 6395
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-23, span: [body, 6395, 6395]}
   label: 度弟難陀
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-24
-    span:
-    - body
-    - 6687
-    - 6687
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-24, span: [body, 6687, 6687]}
   label: 羅睺出家
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6r0030_X_1b-mulu-25
-    span:
-    - body
-    - 6978
-    - 6978
+- ref: {seq: 3, marker_id: KR6r0030_X_1b-mulu-25, span: [body, 6978, 6978]}
   label: 須達見佛
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-juan-start
-    span:
-    - body
-    - 0
-    - 7578
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-juan-start, span: [body, 0, 7578]}
   label: 釋迦如來應化錄上三
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-1, span: [body, 9, 9]}
   label: 布金買地
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-2
-    span:
-    - body
-    - 299
-    - 299
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-2, span: [body, 299, 299]}
   label: 玉耶受訓
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-3
-    span:
-    - body
-    - 589
-    - 589
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-3, span: [body, 589, 589]}
   label: 漁人求度
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-4
-    span:
-    - body
-    - 879
-    - 879
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-4, span: [body, 879, 879]}
   label: 月光諫父
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-5
-    span:
-    - body
-    - 1171
-    - 1171
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-5, span: [body, 1171, 1171]}
   label: 申日毒飯
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-6
-    span:
-    - body
-    - 1462
-    - 1462
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-6, span: [body, 1462, 1462]}
   label: 佛化無惱
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-7
-    span:
-    - body
-    - 1753
-    - 1753
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-7, span: [body, 1753, 1753]}
   label: 降伏六師
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-8
-    span:
-    - body
-    - 2044
-    - 2044
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-8, span: [body, 2044, 2044]}
   label: 持劒害佛
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-9
-    span:
-    - body
-    - 2334
-    - 2334
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-9, span: [body, 2334, 2334]}
   label: 佛救尼犍
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-10
-    span:
-    - body
-    - 2624
-    - 2624
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-10, span: [body, 2624, 2624]}
   label: 初建戒壇
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-11
-    span:
-    - body
-    - 2916
-    - 2916
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-11, span: [body, 2916, 2916]}
   label: 敷宣戒法
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-12
-    span:
-    - body
-    - 3207
-    - 3207
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-12, span: [body, 3207, 3207]}
   label: 姨母求度
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-13
-    span:
-    - body
-    - 3498
-    - 3498
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-13, span: [body, 3498, 3498]}
   label: 度䟦陀女
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-14
-    span:
-    - body
-    - 3788
-    - 3788
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-14, span: [body, 3788, 3788]}
   label: 再還本國
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-15
-    span:
-    - body
-    - 4080
-    - 4080
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-15, span: [body, 4080, 4080]}
   label: 為王說法
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-16
-    span:
-    - body
-    - 4371
-    - 4371
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-16, span: [body, 4371, 4371]}
   label: 佛留影像
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-17
-    span:
-    - body
-    - 4661
-    - 4661
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-17, span: [body, 4661, 4661]}
   label: 度諸釋種
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-18
-    span:
-    - body
-    - 4953
-    - 4953
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-18, span: [body, 4953, 4953]}
   label: 降伏毒龍
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-19
-    span:
-    - body
-    - 5244
-    - 5244
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-19, span: [body, 5244, 5244]}
   label: 化諸婬女
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-20
-    span:
-    - body
-    - 5534
-    - 5534
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-20, span: [body, 5534, 5534]}
   label: 阿難索乳
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-21
-    span:
-    - body
-    - 5826
-    - 5826
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-21, span: [body, 5826, 5826]}
   label: 調伏醉象
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-22
-    span:
-    - body
-    - 6118
-    - 6118
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-22, span: [body, 6118, 6118]}
   label: 張弓害佛
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-23
-    span:
-    - body
-    - 6410
-    - 6410
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-23, span: [body, 6410, 6410]}
   label: 佛化盧志
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-24
-    span:
-    - body
-    - 6702
-    - 6702
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-24, span: [body, 6702, 6702]}
   label: 貧公見佛
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-25
-    span:
-    - body
-    - 6994
-    - 6994
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-25, span: [body, 6994, 6994]}
   label: 老人出家
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6r0030_X_1c-mulu-26
-    span:
-    - body
-    - 7286
-    - 7286
+- ref: {seq: 4, marker_id: KR6r0030_X_1c-mulu-26, span: [body, 7286, 7286]}
   label: 醜女改容
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 14546
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-juan-start, span: [body, 0, 14546]}
   label: 釋迦如來應化錄下一
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-1, span: [body, 9, 9]}
   label: 夫人滿願
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-2
-    span:
-    - body
-    - 300
-    - 300
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-2, span: [body, 300, 300]}
   label: 鸚鵡請佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-3
-    span:
-    - body
-    - 589
-    - 589
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-3, span: [body, 589, 589]}
   label: 惡牛蒙度
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-4
-    span:
-    - body
-    - 880
-    - 880
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-4, span: [body, 880, 880]}
   label: 白狗吠佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-5
-    span:
-    - body
-    - 1169
-    - 1169
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-5, span: [body, 1169, 1169]}
   label: 火中取子
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-6
-    span:
-    - body
-    - 1460
-    - 1460
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-6, span: [body, 1460, 1460]}
   label: 見佛生信
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-7
-    span:
-    - body
-    - 1751
-    - 1751
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-7, span: [body, 1751, 1751]}
   label: 因婦得度
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-8
-    span:
-    - body
-    - 2042
-    - 2042
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-8, span: [body, 2042, 2042]}
   label: 盲兒見佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-9
-    span:
-    - body
-    - 2332
-    - 2332
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-9, span: [body, 2332, 2332]}
   label: 老婢得度
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-10
-    span:
-    - body
-    - 2623
-    - 2623
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-10, span: [body, 2623, 2623]}
   label: 勸親請佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-11
-    span:
-    - body
-    - 2914
-    - 2914
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-11, span: [body, 2914, 2914]}
   label: 囑兒飯佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-12
-    span:
-    - body
-    - 3206
-    - 3206
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-12, span: [body, 3206, 3206]}
   label: 貨錢辦食
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-13
-    span:
-    - body
-    - 3498
-    - 3498
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-13, span: [body, 3498, 3498]}
   label: 老乞遇佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-14
-    span:
-    - body
-    - 3789
-    - 3789
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-14, span: [body, 3789, 3789]}
   label: 說苦佛來
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-15
-    span:
-    - body
-    - 4080
-    - 4080
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-15, span: [body, 4080, 4080]}
   label: 談樂佛至
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-16
-    span:
-    - body
-    - 4370
-    - 4370
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-16, span: [body, 4370, 4370]}
   label: 祀天遇佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-17
-    span:
-    - body
-    - 4660
-    - 4660
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-17, span: [body, 4660, 4660]}
   label: 佛度屠兒
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-18
-    span:
-    - body
-    - 4951
-    - 4951
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-18, span: [body, 4951, 4951]}
   label: 度網漁人
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-19
-    span:
-    - body
-    - 5242
-    - 5242
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-19, span: [body, 5242, 5242]}
   label: 度捕獵人
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-20
-    span:
-    - body
-    - 5534
-    - 5534
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-20, span: [body, 5534, 5534]}
   label: 佛化醜兒
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-21
-    span:
-    - body
-    - 5823
-    - 5823
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-21, span: [body, 5823, 5823]}
   label: 救度賊人
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-22
-    span:
-    - body
-    - 6115
-    - 6115
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-22, span: [body, 6115, 6115]}
   label: 度除糞人
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-23
-    span:
-    - body
-    - 6407
-    - 6407
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-23, span: [body, 6407, 6407]}
   label: 施食緣起
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-24
-    span:
-    - body
-    - 6698
-    - 6698
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-24, span: [body, 6698, 6698]}
   label: 目連救母
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-25
-    span:
-    - body
-    - 6989
-    - 6989
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-25, span: [body, 6989, 6989]}
   label: 佛救嬰兒
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-26
-    span:
-    - body
-    - 7280
-    - 7280
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-26, span: [body, 7280, 7280]}
   label: 金剛請食
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-27
-    span:
-    - body
-    - 7570
-    - 7570
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-27, span: [body, 7570, 7570]}
   label: 鬼母尋子
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-28
-    span:
-    - body
-    - 7860
-    - 7860
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-28, span: [body, 7860, 7860]}
   label: 小兒施土
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-29
-    span:
-    - body
-    - 8152
-    - 8152
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-29, span: [body, 8152, 8152]}
   label: 楊枝淨水
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-30
-    span:
-    - body
-    - 8442
-    - 8442
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-30, span: [body, 8442, 8442]}
   label: 採華獻佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-31
-    span:
-    - body
-    - 8732
-    - 8732
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-31, span: [body, 8732, 8732]}
   label: 燃燈不滅
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-32
-    span:
-    - body
-    - 9022
-    - 9022
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-32, span: [body, 9022, 9022]}
   label: 上幡供佛
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-33
-    span:
-    - body
-    - 9313
-    - 9313
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-33, span: [body, 9313, 9313]}
   label: 施衣得記
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-34
-    span:
-    - body
-    - 9602
-    - 9602
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-34, span: [body, 9602, 9602]}
   label: 衣救龍難
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-35
-    span:
-    - body
-    - 9892
-    - 9892
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-35, span: [body, 9892, 9892]}
   label: 說呪消灾
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-36
-    span:
-    - body
-    - 10184
-    - 10184
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-36, span: [body, 10184, 10184]}
   label: 證明說呪
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-37
-    span:
-    - body
-    - 10475
-    - 10475
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-37, span: [body, 10475, 10475]}
   label: 龍宮說法
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-38
-    span:
-    - body
-    - 10766
-    - 10766
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-38, span: [body, 10766, 10766]}
   label: 天龍雲集
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-39
-    span:
-    - body
-    - 11058
-    - 11058
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-39, span: [body, 11058, 11058]}
   label: 佛讚地藏
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-40
-    span:
-    - body
-    - 11350
-    - 11350
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-40, span: [body, 11350, 11350]}
   label: 勝光問法
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-41
-    span:
-    - body
-    - 11642
-    - 11642
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-41, span: [body, 11642, 11642]}
   label: 維摩示疾
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-42
-    span:
-    - body
-    - 11933
-    - 11933
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-42, span: [body, 11933, 11933]}
   label: 文殊問疾
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-43
-    span:
-    - body
-    - 12224
-    - 12224
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-43, span: [body, 12224, 12224]}
   label: 金鼓懺悔
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-44
-    span:
-    - body
-    - 12515
-    - 12515
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-44, span: [body, 12515, 12515]}
   label: 楞伽說經
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-45
-    span:
-    - body
-    - 12805
-    - 12805
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-45, span: [body, 12805, 12805]}
   label: 圓覺三觀
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-46
-    span:
-    - body
-    - 13097
-    - 13097
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-46, span: [body, 13097, 13097]}
   label: 楞嚴大定
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-47
-    span:
-    - body
-    - 13387
-    - 13387
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-47, span: [body, 13387, 13387]}
   label: 般若真空
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-48
-    span:
-    - body
-    - 13679
-    - 13679
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-48, span: [body, 13679, 13679]}
   label: 付囑國王
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-49
-    span:
-    - body
-    - 13970
-    - 13970
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-49, span: [body, 13970, 13970]}
   label: 法華妙典
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6r0030_X_2a-mulu-50
-    span:
-    - body
-    - 14262
-    - 14262
+- ref: {seq: 5, marker_id: KR6r0030_X_2a-mulu-50, span: [body, 14262, 14262]}
   label: 飯王得病
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 7276
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-juan-start, span: [body, 0, 7276]}
   label: 釋迦如來應化錄下二
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-1, span: [body, 9, 9]}
   label: 佛還覲父
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-2
-    span:
-    - body
-    - 301
-    - 301
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-2, span: [body, 301, 301]}
   label: 殯送父王
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-3
-    span:
-    - body
-    - 591
-    - 591
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-3, span: [body, 591, 591]}
   label: 佛救釋種
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-4
-    span:
-    - body
-    - 882
-    - 882
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-4, span: [body, 882, 882]}
   label: 為母說法
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-5
-    span:
-    - body
-    - 1174
-    - 1174
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-5, span: [body, 1174, 1174]}
   label: 最初造像
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-6
-    span:
-    - body
-    - 1465
-    - 1465
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-6, span: [body, 1465, 1465]}
   label: 浴佛形像
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-7
-    span:
-    - body
-    - 1752
-    - 1752
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-7, span: [body, 1752, 1752]}
   label: 姨母涅槃
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-8
-    span:
-    - body
-    - 2044
-    - 2044
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-8, span: [body, 2044, 2044]}
   label: 請佛入滅
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-9
-    span:
-    - body
-    - 2336
-    - 2336
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-9, span: [body, 2336, 2336]}
   label: 佛指移石
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-10
-    span:
-    - body
-    - 2626
-    - 2626
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-10, span: [body, 2626, 2626]}
   label: 囑分舍利
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-11
-    span:
-    - body
-    - 2916
-    - 2916
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-11, span: [body, 2916, 2916]}
   label: 付囑諸天
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-12
-    span:
-    - body
-    - 3206
-    - 3206
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-12, span: [body, 3206, 3206]}
   label: 付囑龍王
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-13
-    span:
-    - body
-    - 3498
-    - 3498
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-13, span: [body, 3498, 3498]}
   label: 請佛住世
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-14
-    span:
-    - body
-    - 3787
-    - 3787
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-14, span: [body, 3787, 3787]}
   label: 天龍悲泣
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-15
-    span:
-    - body
-    - 4078
-    - 4078
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-15, span: [body, 4078, 4078]}
   label: 魔王說呪
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-16
-    span:
-    - body
-    - 4368
-    - 4368
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-16, span: [body, 4368, 4368]}
   label: 純陀後供
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-17
-    span:
-    - body
-    - 4659
-    - 4659
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-17, span: [body, 4659, 4659]}
   label: 度須䟦陀
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-18
-    span:
-    - body
-    - 4951
-    - 4951
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-18, span: [body, 4951, 4951]}
   label: 佛現金剛
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-19
-    span:
-    - body
-    - 5242
-    - 5242
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-19, span: [body, 5242, 5242]}
   label: 如來懸記
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-20
-    span:
-    - body
-    - 5532
-    - 5532
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-20, span: [body, 5532, 5532]}
   label: 最後垂訓
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-21
-    span:
-    - body
-    - 5821
-    - 5821
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-21, span: [body, 5821, 5821]}
   label: 臨終遺教
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-22
-    span:
-    - body
-    - 6113
-    - 6113
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-22, span: [body, 6113, 6113]}
   label: 茶毗法則
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-23
-    span:
-    - body
-    - 6404
-    - 6404
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-23, span: [body, 6404, 6404]}
   label: 造塔法式
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-24
-    span:
-    - body
-    - 6695
-    - 6695
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-24, span: [body, 6695, 6695]}
   label: 應盡還源
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6r0030_X_2b-mulu-25
-    span:
-    - body
-    - 6984
-    - 6984
+- ref: {seq: 6, marker_id: KR6r0030_X_2b-mulu-25, span: [body, 6984, 6984]}
   label: 雙林入滅
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-juan-start
-    span:
-    - body
-    - 0
-    - 8153
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-juan-start, span: [body, 0, 8153]}
   label: 釋迦如來應化錄下三
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-1
-    span:
-    - body
-    - 9
-    - 9
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-1, span: [body, 9, 9]}
   label: 金剛哀戀
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-2
-    span:
-    - body
-    - 301
-    - 301
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-2, span: [body, 301, 301]}
   label: 佛母得夢
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-3
-    span:
-    - body
-    - 589
-    - 589
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-3, span: [body, 589, 589]}
   label: 昇天報母
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-4
-    span:
-    - body
-    - 880
-    - 880
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-4, span: [body, 880, 880]}
   label: 佛母散華
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-5
-    span:
-    - body
-    - 1170
-    - 1170
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-5, span: [body, 1170, 1170]}
   label: 佛從棺起
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-6
-    span:
-    - body
-    - 1462
-    - 1462
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-6, span: [body, 1462, 1462]}
   label: 金棺不動
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-7
-    span:
-    - body
-    - 1751
-    - 1751
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-7, span: [body, 1751, 1751]}
   label: 金棺自舉
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-8
-    span:
-    - body
-    - 2043
-    - 2043
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-8, span: [body, 2043, 2043]}
   label: 佛現雙足
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-9
-    span:
-    - body
-    - 2334
-    - 2334
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-9, span: [body, 2334, 2334]}
   label: 凡火不然
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-10
-    span:
-    - body
-    - 2625
-    - 2625
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-10, span: [body, 2625, 2625]}
   label: 聖火自焚
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-11
-    span:
-    - body
-    - 2916
-    - 2916
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-11, span: [body, 2916, 2916]}
   label: 均分舍利
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-12
-    span:
-    - body
-    - 3208
-    - 3208
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-12, span: [body, 3208, 3208]}
   label: 結集法藏
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-13
-    span:
-    - body
-    - 3498
-    - 3498
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-13, span: [body, 3498, 3498]}
   label: 育王起塔
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-14
-    span:
-    - body
-    - 3790
-    - 3790
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-14, span: [body, 3790, 3790]}
   label: 育王得珠
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-15
-    span:
-    - body
-    - 4081
-    - 4081
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-15, span: [body, 4081, 4081]}
   label: 迦葉付法
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-16
-    span:
-    - body
-    - 4371
-    - 4371
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-16, span: [body, 4371, 4371]}
   label: 迦葉入定
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-17
-    span:
-    - body
-    - 4663
-    - 4663
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-17, span: [body, 4663, 4663]}
   label: 商那受法
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-18
-    span:
-    - body
-    - 4954
-    - 4954
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-18, span: [body, 4954, 4954]}
   label: 毱多籌筭
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-19
-    span:
-    - body
-    - 5241
-    - 5241
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-19, span: [body, 5241, 5241]}
   label: 蜜多持幡
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-20
-    span:
-    - body
-    - 5529
-    - 5529
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-20, span: [body, 5529, 5529]}
   label: 馬鳴辭屈
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-21
-    span:
-    - body
-    - 5821
-    - 5821
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-21, span: [body, 5821, 5821]}
   label: 龍樹造論
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-22
-    span:
-    - body
-    - 6112
-    - 6112
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-22, span: [body, 6112, 6112]}
   label: 提婆鑿眸
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-23
-    span:
-    - body
-    - 6404
-    - 6404
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-23, span: [body, 6404, 6404]}
   label: 天親造論
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-24
-    span:
-    - body
-    - 6695
-    - 6695
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-24, span: [body, 6695, 6695]}
   label: 神僧應供
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-25
-    span:
-    - body
-    - 6987
-    - 6987
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-25, span: [body, 6987, 6987]}
   label: 十大明王
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-26
-    span:
-    - body
-    - 7279
-    - 7279
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-26, span: [body, 7279, 7279]}
   label: 護法諸天
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-27
-    span:
-    - body
-    - 7572
-    - 7572
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-27, span: [body, 7572, 7572]}
   label: 師子傳法
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6r0030_X_2c-mulu-28
-    span:
-    - body
-    - 7861
-    - 7861
+- ref: {seq: 7, marker_id: KR6r0030_X_2c-mulu-28, span: [body, 7861, 7861]}
   label: 達磨西來
   type: mulu
   level: 1
-hash: sha256:c444682c3413bbdf1d02502d1fcf3bcb02e709f0f1e29933747ad064f150bd31
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:4a5df3bc928822a3c0155141df126ccab98b857e2854e8d81c12bb56864e5c00

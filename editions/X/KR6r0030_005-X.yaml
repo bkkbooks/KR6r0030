@@ -8,56 +8,56 @@ body:
   hash: sha256:e97fd31745a08636030d3c2d6dc5ded973c2a9c21b542638a625bf6178691a81
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 釋迦如來應化錄下一, id: KR6r0030_X_2a-juan-start, juan_n: 2a, jhead: 釋迦如來應化錄下一}
-  - {type: 其他, offset: 9, content: 夫人滿願, id: KR6r0030_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 300, content: 鸚鵡請佛, id: KR6r0030_X_2a-mulu-2, level: '1'}
-  - {type: 其他, offset: 589, content: 惡牛蒙度, id: KR6r0030_X_2a-mulu-3, level: '1'}
-  - {type: 其他, offset: 880, content: 白狗吠佛, id: KR6r0030_X_2a-mulu-4, level: '1'}
-  - {type: 其他, offset: 1169, content: 火中取子, id: KR6r0030_X_2a-mulu-5, level: '1'}
-  - {type: 其他, offset: 1460, content: 見佛生信, id: KR6r0030_X_2a-mulu-6, level: '1'}
-  - {type: 其他, offset: 1751, content: 因婦得度, id: KR6r0030_X_2a-mulu-7, level: '1'}
-  - {type: 其他, offset: 2042, content: 盲兒見佛, id: KR6r0030_X_2a-mulu-8, level: '1'}
-  - {type: 其他, offset: 2332, content: 老婢得度, id: KR6r0030_X_2a-mulu-9, level: '1'}
-  - {type: 其他, offset: 2623, content: 勸親請佛, id: KR6r0030_X_2a-mulu-10, level: '1'}
-  - {type: 其他, offset: 2914, content: 囑兒飯佛, id: KR6r0030_X_2a-mulu-11, level: '1'}
-  - {type: 其他, offset: 3206, content: 貨錢辦食, id: KR6r0030_X_2a-mulu-12, level: '1'}
-  - {type: 其他, offset: 3498, content: 老乞遇佛, id: KR6r0030_X_2a-mulu-13, level: '1'}
-  - {type: 其他, offset: 3789, content: 說苦佛來, id: KR6r0030_X_2a-mulu-14, level: '1'}
-  - {type: 其他, offset: 4080, content: 談樂佛至, id: KR6r0030_X_2a-mulu-15, level: '1'}
-  - {type: 其他, offset: 4370, content: 祀天遇佛, id: KR6r0030_X_2a-mulu-16, level: '1'}
-  - {type: 其他, offset: 4660, content: 佛度屠兒, id: KR6r0030_X_2a-mulu-17, level: '1'}
-  - {type: 其他, offset: 4951, content: 度網漁人, id: KR6r0030_X_2a-mulu-18, level: '1'}
-  - {type: 其他, offset: 5242, content: 度捕獵人, id: KR6r0030_X_2a-mulu-19, level: '1'}
-  - {type: 其他, offset: 5534, content: 佛化醜兒, id: KR6r0030_X_2a-mulu-20, level: '1'}
-  - {type: 其他, offset: 5823, content: 救度賊人, id: KR6r0030_X_2a-mulu-21, level: '1'}
-  - {type: 其他, offset: 6115, content: 度除糞人, id: KR6r0030_X_2a-mulu-22, level: '1'}
-  - {type: 其他, offset: 6407, content: 施食緣起, id: KR6r0030_X_2a-mulu-23, level: '1'}
-  - {type: 其他, offset: 6698, content: 目連救母, id: KR6r0030_X_2a-mulu-24, level: '1'}
-  - {type: 其他, offset: 6989, content: 佛救嬰兒, id: KR6r0030_X_2a-mulu-25, level: '1'}
-  - {type: 其他, offset: 7280, content: 金剛請食, id: KR6r0030_X_2a-mulu-26, level: '1'}
-  - {type: 其他, offset: 7570, content: 鬼母尋子, id: KR6r0030_X_2a-mulu-27, level: '1'}
-  - {type: 其他, offset: 7860, content: 小兒施土, id: KR6r0030_X_2a-mulu-28, level: '1'}
-  - {type: 其他, offset: 8152, content: 楊枝淨水, id: KR6r0030_X_2a-mulu-29, level: '1'}
-  - {type: 其他, offset: 8442, content: 採華獻佛, id: KR6r0030_X_2a-mulu-30, level: '1'}
-  - {type: 其他, offset: 8732, content: 燃燈不滅, id: KR6r0030_X_2a-mulu-31, level: '1'}
-  - {type: 其他, offset: 9022, content: 上幡供佛, id: KR6r0030_X_2a-mulu-32, level: '1'}
-  - {type: 其他, offset: 9313, content: 施衣得記, id: KR6r0030_X_2a-mulu-33, level: '1'}
-  - {type: 其他, offset: 9602, content: 衣救龍難, id: KR6r0030_X_2a-mulu-34, level: '1'}
-  - {type: 其他, offset: 9892, content: 說呪消灾, id: KR6r0030_X_2a-mulu-35, level: '1'}
-  - {type: 其他, offset: 10184, content: 證明說呪, id: KR6r0030_X_2a-mulu-36, level: '1'}
-  - {type: 其他, offset: 10475, content: 龍宮說法, id: KR6r0030_X_2a-mulu-37, level: '1'}
-  - {type: 其他, offset: 10766, content: 天龍雲集, id: KR6r0030_X_2a-mulu-38, level: '1'}
-  - {type: 其他, offset: 11058, content: 佛讚地藏, id: KR6r0030_X_2a-mulu-39, level: '1'}
-  - {type: 其他, offset: 11350, content: 勝光問法, id: KR6r0030_X_2a-mulu-40, level: '1'}
-  - {type: 其他, offset: 11642, content: 維摩示疾, id: KR6r0030_X_2a-mulu-41, level: '1'}
-  - {type: 其他, offset: 11933, content: 文殊問疾, id: KR6r0030_X_2a-mulu-42, level: '1'}
-  - {type: 其他, offset: 12224, content: 金鼓懺悔, id: KR6r0030_X_2a-mulu-43, level: '1'}
-  - {type: 其他, offset: 12515, content: 楞伽說經, id: KR6r0030_X_2a-mulu-44, level: '1'}
-  - {type: 其他, offset: 12805, content: 圓覺三觀, id: KR6r0030_X_2a-mulu-45, level: '1'}
-  - {type: 其他, offset: 13097, content: 楞嚴大定, id: KR6r0030_X_2a-mulu-46, level: '1'}
-  - {type: 其他, offset: 13387, content: 般若真空, id: KR6r0030_X_2a-mulu-47, level: '1'}
-  - {type: 其他, offset: 13679, content: 付囑國王, id: KR6r0030_X_2a-mulu-48, level: '1'}
-  - {type: 其他, offset: 13970, content: 法華妙典, id: KR6r0030_X_2a-mulu-49, level: '1'}
-  - {type: 其他, offset: 14262, content: 飯王得病, id: KR6r0030_X_2a-mulu-50, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 夫人滿願, id: KR6r0030_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 300, content: 鸚鵡請佛, id: KR6r0030_X_2a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 589, content: 惡牛蒙度, id: KR6r0030_X_2a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 880, content: 白狗吠佛, id: KR6r0030_X_2a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1169, content: 火中取子, id: KR6r0030_X_2a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1460, content: 見佛生信, id: KR6r0030_X_2a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1751, content: 因婦得度, id: KR6r0030_X_2a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2042, content: 盲兒見佛, id: KR6r0030_X_2a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2332, content: 老婢得度, id: KR6r0030_X_2a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2623, content: 勸親請佛, id: KR6r0030_X_2a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2914, content: 囑兒飯佛, id: KR6r0030_X_2a-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3206, content: 貨錢辦食, id: KR6r0030_X_2a-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3498, content: 老乞遇佛, id: KR6r0030_X_2a-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3789, content: 說苦佛來, id: KR6r0030_X_2a-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4080, content: 談樂佛至, id: KR6r0030_X_2a-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4370, content: 祀天遇佛, id: KR6r0030_X_2a-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4660, content: 佛度屠兒, id: KR6r0030_X_2a-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4951, content: 度網漁人, id: KR6r0030_X_2a-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5242, content: 度捕獵人, id: KR6r0030_X_2a-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5534, content: 佛化醜兒, id: KR6r0030_X_2a-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5823, content: 救度賊人, id: KR6r0030_X_2a-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6115, content: 度除糞人, id: KR6r0030_X_2a-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6407, content: 施食緣起, id: KR6r0030_X_2a-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6698, content: 目連救母, id: KR6r0030_X_2a-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6989, content: 佛救嬰兒, id: KR6r0030_X_2a-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7280, content: 金剛請食, id: KR6r0030_X_2a-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7570, content: 鬼母尋子, id: KR6r0030_X_2a-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7860, content: 小兒施土, id: KR6r0030_X_2a-mulu-28, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8152, content: 楊枝淨水, id: KR6r0030_X_2a-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8442, content: 採華獻佛, id: KR6r0030_X_2a-mulu-30, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8732, content: 燃燈不滅, id: KR6r0030_X_2a-mulu-31, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9022, content: 上幡供佛, id: KR6r0030_X_2a-mulu-32, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9313, content: 施衣得記, id: KR6r0030_X_2a-mulu-33, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9602, content: 衣救龍難, id: KR6r0030_X_2a-mulu-34, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9892, content: 說呪消灾, id: KR6r0030_X_2a-mulu-35, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10184, content: 證明說呪, id: KR6r0030_X_2a-mulu-36, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10475, content: 龍宮說法, id: KR6r0030_X_2a-mulu-37, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10766, content: 天龍雲集, id: KR6r0030_X_2a-mulu-38, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11058, content: 佛讚地藏, id: KR6r0030_X_2a-mulu-39, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11350, content: 勝光問法, id: KR6r0030_X_2a-mulu-40, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11642, content: 維摩示疾, id: KR6r0030_X_2a-mulu-41, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11933, content: 文殊問疾, id: KR6r0030_X_2a-mulu-42, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12224, content: 金鼓懺悔, id: KR6r0030_X_2a-mulu-43, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12515, content: 楞伽說經, id: KR6r0030_X_2a-mulu-44, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12805, content: 圓覺三觀, id: KR6r0030_X_2a-mulu-45, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13097, content: 楞嚴大定, id: KR6r0030_X_2a-mulu-46, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13387, content: 般若真空, id: KR6r0030_X_2a-mulu-47, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13679, content: 付囑國王, id: KR6r0030_X_2a-mulu-48, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13970, content: 法華妙典, id: KR6r0030_X_2a-mulu-49, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14262, content: 飯王得病, id: KR6r0030_X_2a-mulu-50, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 14546, content: 釋迦如來應化錄下一, id: KR6r0030_X_2a-juan-end, juan_n: 2a, jhead: 釋迦如來應化錄下一}
 metadata:
   title: 釋迦如來應化錄
@@ -67,4 +67,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
     old_id: X75n1511
-hash: sha256:853116e74b6abc65efc20845fd980f0ad79a61c8ca316f2f84402075cffd9d57
+hash: sha256:afdade3e58c9506ade588d5967bc5a14a6e74956ea7f4f8942066f0202ae692b

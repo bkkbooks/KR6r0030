@@ -8,32 +8,32 @@ body:
   hash: sha256:1a4b9e4a471576cfe8020c965faa6d5d9f87131982be63bf2943d0cc85413db6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 釋迦如來應化錄上三, id: KR6r0030_X_1c-juan-start, juan_n: 1c, jhead: 釋迦如來應化錄上三}
-  - {type: 其他, offset: 9, content: 布金買地, id: KR6r0030_X_1c-mulu-1, level: '1'}
-  - {type: 其他, offset: 299, content: 玉耶受訓, id: KR6r0030_X_1c-mulu-2, level: '1'}
-  - {type: 其他, offset: 589, content: 漁人求度, id: KR6r0030_X_1c-mulu-3, level: '1'}
-  - {type: 其他, offset: 879, content: 月光諫父, id: KR6r0030_X_1c-mulu-4, level: '1'}
-  - {type: 其他, offset: 1171, content: 申日毒飯, id: KR6r0030_X_1c-mulu-5, level: '1'}
-  - {type: 其他, offset: 1462, content: 佛化無惱, id: KR6r0030_X_1c-mulu-6, level: '1'}
-  - {type: 其他, offset: 1753, content: 降伏六師, id: KR6r0030_X_1c-mulu-7, level: '1'}
-  - {type: 其他, offset: 2044, content: 持劒害佛, id: KR6r0030_X_1c-mulu-8, level: '1'}
-  - {type: 其他, offset: 2334, content: 佛救尼犍, id: KR6r0030_X_1c-mulu-9, level: '1'}
-  - {type: 其他, offset: 2624, content: 初建戒壇, id: KR6r0030_X_1c-mulu-10, level: '1'}
-  - {type: 其他, offset: 2916, content: 敷宣戒法, id: KR6r0030_X_1c-mulu-11, level: '1'}
-  - {type: 其他, offset: 3207, content: 姨母求度, id: KR6r0030_X_1c-mulu-12, level: '1'}
-  - {type: 其他, offset: 3498, content: 度䟦陀女, id: KR6r0030_X_1c-mulu-13, level: '1'}
-  - {type: 其他, offset: 3788, content: 再還本國, id: KR6r0030_X_1c-mulu-14, level: '1'}
-  - {type: 其他, offset: 4080, content: 為王說法, id: KR6r0030_X_1c-mulu-15, level: '1'}
-  - {type: 其他, offset: 4371, content: 佛留影像, id: KR6r0030_X_1c-mulu-16, level: '1'}
-  - {type: 其他, offset: 4661, content: 度諸釋種, id: KR6r0030_X_1c-mulu-17, level: '1'}
-  - {type: 其他, offset: 4953, content: 降伏毒龍, id: KR6r0030_X_1c-mulu-18, level: '1'}
-  - {type: 其他, offset: 5244, content: 化諸婬女, id: KR6r0030_X_1c-mulu-19, level: '1'}
-  - {type: 其他, offset: 5534, content: 阿難索乳, id: KR6r0030_X_1c-mulu-20, level: '1'}
-  - {type: 其他, offset: 5826, content: 調伏醉象, id: KR6r0030_X_1c-mulu-21, level: '1'}
-  - {type: 其他, offset: 6118, content: 張弓害佛, id: KR6r0030_X_1c-mulu-22, level: '1'}
-  - {type: 其他, offset: 6410, content: 佛化盧志, id: KR6r0030_X_1c-mulu-23, level: '1'}
-  - {type: 其他, offset: 6702, content: 貧公見佛, id: KR6r0030_X_1c-mulu-24, level: '1'}
-  - {type: 其他, offset: 6994, content: 老人出家, id: KR6r0030_X_1c-mulu-25, level: '1'}
-  - {type: 其他, offset: 7286, content: 醜女改容, id: KR6r0030_X_1c-mulu-26, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 布金買地, id: KR6r0030_X_1c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 299, content: 玉耶受訓, id: KR6r0030_X_1c-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 589, content: 漁人求度, id: KR6r0030_X_1c-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 879, content: 月光諫父, id: KR6r0030_X_1c-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1171, content: 申日毒飯, id: KR6r0030_X_1c-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1462, content: 佛化無惱, id: KR6r0030_X_1c-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1753, content: 降伏六師, id: KR6r0030_X_1c-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2044, content: 持劒害佛, id: KR6r0030_X_1c-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2334, content: 佛救尼犍, id: KR6r0030_X_1c-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2624, content: 初建戒壇, id: KR6r0030_X_1c-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2916, content: 敷宣戒法, id: KR6r0030_X_1c-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3207, content: 姨母求度, id: KR6r0030_X_1c-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3498, content: 度䟦陀女, id: KR6r0030_X_1c-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3788, content: 再還本國, id: KR6r0030_X_1c-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4080, content: 為王說法, id: KR6r0030_X_1c-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4371, content: 佛留影像, id: KR6r0030_X_1c-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4661, content: 度諸釋種, id: KR6r0030_X_1c-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4953, content: 降伏毒龍, id: KR6r0030_X_1c-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5244, content: 化諸婬女, id: KR6r0030_X_1c-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5534, content: 阿難索乳, id: KR6r0030_X_1c-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5826, content: 調伏醉象, id: KR6r0030_X_1c-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6118, content: 張弓害佛, id: KR6r0030_X_1c-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6410, content: 佛化盧志, id: KR6r0030_X_1c-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6702, content: 貧公見佛, id: KR6r0030_X_1c-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6994, content: 老人出家, id: KR6r0030_X_1c-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7286, content: 醜女改容, id: KR6r0030_X_1c-mulu-26, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7578, content: 釋迦如來應化錄上三, id: KR6r0030_X_1c-juan-end, juan_n: 1c, jhead: 釋迦如來應化錄上三}
 metadata:
   title: 釋迦如來應化錄
@@ -43,4 +43,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X75/X75n1511.xml
     old_id: X75n1511
-hash: sha256:93da5216e9574518bc2a820a41554017a34bb3161e5daca0007b08c6baf574fb
+hash: sha256:f0c80d31e4f50815a509c68a1a06997da0c1d2c6e9f6e9a5f7b9368e0e8b9d14
